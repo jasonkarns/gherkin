@@ -20,5 +20,5 @@
     , "url" : "http://github.com/cucumber/gherkin/raw/master/LICENSE"
     }
   ]
-, "devDependencies" : { "uglify-js" : "1.2.5" }
+, "devDependencies" : { "uglify-js" : "2.6.0" }
 }
